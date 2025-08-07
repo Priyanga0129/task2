@@ -1,0 +1,47 @@
+    html, body {
+  overflow-x: hidden !important ;
+}
+
+    
+    
+    .navbar-nav .nav-link {
+      transition: color 0.4s ease, text-shadow 0.3s ease;
+    }
+    .navbar-nav .nav-link:hover {
+      color: #00e676 !important; /* vibrant green */
+      text-shadow: 0 0 8px rgba(0, 230, 118, 0.5);
+    }
+    .form-control:focus {
+      border-color: #00e676 !important;
+      box-shadow: 0 0 0 0.2rem rgba(0, 230, 118, 0.25);
+    }
+     footer a:hover {
+      color: #00e676 !important;
+      text-shadow: 0 0 8px rgba(0, 230, 118, 0.5);
+    }
+@media (min-width: 1400px) {
+    .bg-slide-desktop {
+      margin-right: -50px;
+    margin-bottom: -99px;
+    z-index: 1;
+    }
+  }
+
+
+  /* Optional: center the arrow icon inside */
+  .swiper-button-next::after,
+  .swiper-button-prev::after {
+    color: rgba(0, 230, 118, 0.25); 
+    font-size: 20px;
+  }
+
+   .swiper-pagination-bullet {
+    color:rgba(0, 230, 118, 0.5); /* default dot */
+    opacity: 1;
+  }
+
+  .swiper-pagination-bullet-active {
+    color: rgb(0, 230, 118); /* active dot */
+  }   
+
+   
